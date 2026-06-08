@@ -144,8 +144,6 @@ O select de marca é populado automaticamente — nenhuma alteração no HTML ne
 ## Fontes das tabelas de tamanho
 
 - Tabelas oficiais de cada marca
-- [B2Online — Tabela de medidas por marca](https://www.b2online.com.br/tabela-interna)
-- [LK Sneakers — Guia de tamanhos 2025](https://lksneakers.com.br/pages/guia-de-tamanhos)
 - Padrão ABNT para numeração brasileira de calçados
 
 ---
